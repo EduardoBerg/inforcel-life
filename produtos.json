@@ -1,0 +1,3376 @@
+[
+ {
+  "id": "apple-iphone-duo-512-gb-novo-branco-preto",
+  "marca": "Apple",
+  "modelo": "iPhone Duo",
+  "memoria": "512 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Branco",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 16579.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-duo-256-gb-novo-preto",
+  "marca": "Apple",
+  "modelo": "iPhone Duo",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 15379.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-duo-256-gb-novo-branco",
+  "marca": "Apple",
+  "modelo": "iPhone Duo",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Branco"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 15479.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-18-pro-max-1-tb-novo-bordo",
+  "marca": "Apple",
+  "modelo": "iPhone 18 Pro Max",
+  "memoria": "1 TB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Bordô"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 13879.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-18-pro-max-512-gb-novo-bordo-preto-azul",
+  "marca": "Apple",
+  "modelo": "iPhone 18 Pro Max",
+  "memoria": "512 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Bordô",
+   "Preto",
+   "Azul"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 10979.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-18-pro-max-256-gb-novo-silver-preto",
+  "marca": "Apple",
+  "modelo": "iPhone 18 Pro Max",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Silver",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 9279.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-18-pro-max-256-gb-novo-azul",
+  "marca": "Apple",
+  "modelo": "iPhone 18 Pro Max",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Azul"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 9379.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-18-pro-max-256-gb-novo-bordo",
+  "marca": "Apple",
+  "modelo": "iPhone 18 Pro Max",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Bordô"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 9479.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-18-pro-256-gb-novo-azul-bordo-preto-silver",
+  "marca": "Apple",
+  "modelo": "iPhone 18 Pro",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Azul",
+   "Bordô",
+   "Preto",
+   "Silver"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 8729.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-17-pro-max-512-gb-novo-laranja-azul",
+  "marca": "Apple",
+  "modelo": "iPhone 17 Pro Max",
+  "memoria": "512 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Laranja",
+   "Azul"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 9129.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-17-pro-max-512-gb-novo-silver",
+  "marca": "Apple",
+  "modelo": "iPhone 17 Pro Max",
+  "memoria": "512 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Silver"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 9679.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-17-pro-max-256-gb-novo-laranja",
+  "marca": "Apple",
+  "modelo": "iPhone 17 Pro Max",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Laranja"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 8079.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-17-pro-max-256-gb-novo-azul",
+  "marca": "Apple",
+  "modelo": "iPhone 17 Pro Max",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Azul"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 8129.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-17-pro-max-256-gb-novo-silver",
+  "marca": "Apple",
+  "modelo": "iPhone 17 Pro Max",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Silver"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 8479.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-17-pro-512-gb-novo-silver",
+  "marca": "Apple",
+  "modelo": "iPhone 17 Pro",
+  "memoria": "512 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Silver"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 9079.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-17-256-gb-novo-branco-lavanda-preto-azul",
+  "marca": "Apple",
+  "modelo": "iPhone 17",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Branco",
+   "Lavanda",
+   "Preto",
+   "Azul"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 5979.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-17e-256-gb-novo-preto",
+  "marca": "Apple",
+  "modelo": "iPhone 17e",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 4379.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-17-air-256-gb-novo-gold",
+  "marca": "Apple",
+  "modelo": "iPhone 17 Air",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Gold"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 5929.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-16-pro-max-256-gb-novo-desert",
+  "marca": "Apple",
+  "modelo": "iPhone 16 Pro Max",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Desert"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 7129.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-16-pro-max-256-gb-novo-preto",
+  "marca": "Apple",
+  "modelo": "iPhone 16 Pro Max",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 7029.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-16-128-gb-novo-azul-branco-preto-rosa",
+  "marca": "Apple",
+  "modelo": "iPhone 16",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Azul",
+   "Branco",
+   "Preto",
+   "Rosa"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 5079.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-16e-256-gb-novo-branco",
+  "marca": "Apple",
+  "modelo": "iPhone 16e",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Branco"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 3779.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-15-pro-max-512-gb-novo-natural",
+  "marca": "Apple",
+  "modelo": "iPhone 15 Pro Max",
+  "memoria": "512 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Natural"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 6579.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-15-pro-max-256-gb-novo-natural-preto",
+  "marca": "Apple",
+  "modelo": "iPhone 15 Pro Max",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Natural",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 6029.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple",
+   "CPO"
+  ]
+ },
+ {
+  "id": "apple-iphone-15-pro-1-tb-novo-preto",
+  "marca": "Apple",
+  "modelo": "iPhone 15 Pro",
+  "memoria": "1 TB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 6679.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple",
+   "Não ativado / caixa aberta",
+   "Anatel"
+  ]
+ },
+ {
+  "id": "apple-iphone-15-128-gb-novo-preto",
+  "marca": "Apple",
+  "modelo": "iPhone 15",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 4279.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-15-128-gb-novo-azul",
+  "marca": "Apple",
+  "modelo": "iPhone 15",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Azul"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 4329.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-15-128-gb-novo-preto-2",
+  "marca": "Apple",
+  "modelo": "iPhone 15",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 4079.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple",
+   "Não ativado / caixa aberta",
+   "Anatel"
+  ]
+ },
+ {
+  "id": "apple-iphone-14-128-gb-novo-preto",
+  "marca": "Apple",
+  "modelo": "iPhone 14",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 3929.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple"
+  ]
+ },
+ {
+  "id": "apple-iphone-14-128-gb-novo-branco",
+  "marca": "Apple",
+  "modelo": "iPhone 14",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Branco"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 3829.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple",
+   "CPO"
+  ]
+ },
+ {
+  "id": "apple-iphone-13-256-gb-novo-preto",
+  "marca": "Apple",
+  "modelo": "iPhone 13",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 3579.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Lacrado",
+   "Garantia Apple",
+   "CPO"
+  ]
+ },
+ {
+  "id": "apple-iphone-17-pro-max-256-gb-seminovo-azul-laranja",
+  "marca": "Apple",
+  "modelo": "iPhone 17 Pro Max",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Azul",
+   "Laranja"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 7629.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-17-pro-max-256-gb-seminovo-silver",
+  "marca": "Apple",
+  "modelo": "iPhone 17 Pro Max",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Silver"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 7829.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-17-256-gb-seminovo-preto-branco",
+  "marca": "Apple",
+  "modelo": "iPhone 17",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Preto",
+   "Branco"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 5679.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-17-air-256-gb-seminovo-branco",
+  "marca": "Apple",
+  "modelo": "iPhone 17 Air",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Branco"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 4779.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-16-pro-max-1-tb-seminovo-desert",
+  "marca": "Apple",
+  "modelo": "iPhone 16 Pro Max",
+  "memoria": "1 TB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Desert"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 6379.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-16-pro-max-512-gb-seminovo-desert-natural",
+  "marca": "Apple",
+  "modelo": "iPhone 16 Pro Max",
+  "memoria": "512 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Desert",
+   "Natural"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 6279.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-16-pro-max-256-gb-seminovo-desert-natural-preto",
+  "marca": "Apple",
+  "modelo": "iPhone 16 Pro Max",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Desert",
+   "Natural",
+   "Preto"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 5479.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-16-pro-128-gb-seminovo-desert",
+  "marca": "Apple",
+  "modelo": "iPhone 16 Pro",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Desert"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 4729.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-16-plus-128-gb-seminovo-branco-preto",
+  "marca": "Apple",
+  "modelo": "iPhone 16 Plus",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Branco",
+   "Preto"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 4629.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-16-128-gb-seminovo-preto-azul",
+  "marca": "Apple",
+  "modelo": "iPhone 16",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Preto",
+   "Azul"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 4129.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-16-128-gb-seminovo-rosa-branco",
+  "marca": "Apple",
+  "modelo": "iPhone 16",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Rosa",
+   "Branco"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 4329.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-15-pro-max-1-tb-seminovo-azul",
+  "marca": "Apple",
+  "modelo": "iPhone 15 Pro Max",
+  "memoria": "1 TB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Azul"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 4879.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-15-pro-max-512-gb-seminovo-natural",
+  "marca": "Apple",
+  "modelo": "iPhone 15 Pro Max",
+  "memoria": "512 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Natural"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 4779.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-15-pro-max-256-gb-seminovo-natural-branco-azul-preto",
+  "marca": "Apple",
+  "modelo": "iPhone 15 Pro Max",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Natural",
+   "Branco",
+   "Azul",
+   "Preto"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 4679.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-15-pro-256-gb-seminovo-azul-natural-branco",
+  "marca": "Apple",
+  "modelo": "iPhone 15 Pro",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Azul",
+   "Natural",
+   "Branco"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 4029.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-15-pro-128-gb-seminovo-natural-branco-preto-azul",
+  "marca": "Apple",
+  "modelo": "iPhone 15 Pro",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Natural",
+   "Branco",
+   "Preto",
+   "Azul"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 3879.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-15-plus-128-gb-seminovo-rosa-azul",
+  "marca": "Apple",
+  "modelo": "iPhone 15 Plus",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Rosa",
+   "Azul"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 3379.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-15-256-gb-seminovo-rosa",
+  "marca": "Apple",
+  "modelo": "iPhone 15",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Rosa"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 3479.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-15-128-gb-seminovo-rosa-azul-preto",
+  "marca": "Apple",
+  "modelo": "iPhone 15",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Rosa",
+   "Azul",
+   "Preto"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 3079.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-14-pro-max-256-gb-seminovo-roxo-preto-gold-branco",
+  "marca": "Apple",
+  "modelo": "iPhone 14 Pro Max",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Roxo",
+   "Preto",
+   "Gold",
+   "Branco"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 4029.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-14-pro-max-128-gb-seminovo-roxo-preto",
+  "marca": "Apple",
+  "modelo": "iPhone 14 Pro Max",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Roxo",
+   "Preto"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 3679.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-14-pro-max-128-gb-seminovo-gold",
+  "marca": "Apple",
+  "modelo": "iPhone 14 Pro Max",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Gold"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 3729.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-14-pro-256-gb-seminovo-roxo",
+  "marca": "Apple",
+  "modelo": "iPhone 14 Pro",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Roxo"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 3479.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-14-pro-128-gb-seminovo-roxo-preto-gold-branco",
+  "marca": "Apple",
+  "modelo": "iPhone 14 Pro",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Roxo",
+   "Preto",
+   "Gold",
+   "Branco"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 3379.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-14-plus-128-gb-seminovo-azul-preto-branco-lilas",
+  "marca": "Apple",
+  "modelo": "iPhone 14 Plus",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Azul",
+   "Preto",
+   "Branco",
+   "Lilás"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 2779.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-14-256-gb-seminovo-azul-lilas",
+  "marca": "Apple",
+  "modelo": "iPhone 14",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Azul",
+   "Lilás"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 2829.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-14-128-gb-seminovo-branco-preto-azul-lilas",
+  "marca": "Apple",
+  "modelo": "iPhone 14",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Branco",
+   "Preto",
+   "Azul",
+   "Lilás"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 2529.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-13-pro-max-128-gb-seminovo-azul",
+  "marca": "Apple",
+  "modelo": "iPhone 13 Pro Max",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Azul"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 3179.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-13-pro-256-gb-seminovo-gold-azul",
+  "marca": "Apple",
+  "modelo": "iPhone 13 Pro",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Gold",
+   "Azul"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 3029.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-13-pro-128-gb-seminovo-azul-gold-branco-preto",
+  "marca": "Apple",
+  "modelo": "iPhone 13 Pro",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Azul",
+   "Gold",
+   "Branco",
+   "Preto"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 2879.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-13-256-gb-seminovo-branco-rosa-preto",
+  "marca": "Apple",
+  "modelo": "iPhone 13",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Branco",
+   "Rosa",
+   "Preto"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 2629.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-13-128-gb-seminovo-branco-rosa",
+  "marca": "Apple",
+  "modelo": "iPhone 13",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Branco",
+   "Rosa"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 2329.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-13-128-gb-seminovo-preto",
+  "marca": "Apple",
+  "modelo": "iPhone 13",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 2279.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-12-pro-max-128-gb-seminovo-azul",
+  "marca": "Apple",
+  "modelo": "iPhone 12 Pro Max",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Azul"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 2679.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-12-pro-256-gb-seminovo-gold-preto",
+  "marca": "Apple",
+  "modelo": "iPhone 12 Pro",
+  "memoria": "256 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Gold",
+   "Preto"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 2429.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-12-pro-128-gb-seminovo-gold-azul",
+  "marca": "Apple",
+  "modelo": "iPhone 12 Pro",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Gold",
+   "Azul"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 2329.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "apple-iphone-12-128-gb-seminovo-lilas-azul-preto",
+  "marca": "Apple",
+  "modelo": "iPhone 12",
+  "memoria": "128 GB",
+  "ram": "",
+  "nfc": false,
+  "cores": [
+   "Lilás",
+   "Azul",
+   "Preto"
+  ],
+  "condicao": "Seminovo",
+  "bateria": "a consultar",
+  "preco": 1979.99,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": [
+   "Versão EUA"
+  ]
+ },
+ {
+  "id": "honor-honor-x5c-plus-256-gb-4-gb-nfc-novo-preto",
+  "marca": "Honor",
+  "modelo": "Honor X5c Plus",
+  "memoria": "256 GB",
+  "ram": "4 GB",
+  "nfc": true,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1200,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "hotwav-hotwav-a17-pro-max-128-gb-4-gb-novo-laranja-prata-preto",
+  "marca": "Hotwav",
+  "modelo": "Hotwav A17 Pro Max",
+  "memoria": "128 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Laranja",
+   "Prata",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1110,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "hotwav-hotwav-a18-pro-max-128-gb-6-gb-nfc-novo-laranja-cinza",
+  "marca": "Hotwav",
+  "modelo": "Hotwav A18 Pro Max",
+  "memoria": "128 GB",
+  "ram": "6 GB",
+  "nfc": true,
+  "cores": [
+   "Laranja",
+   "Cinza"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1400,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "hotwav-hotwav-a18-pro-max-128-gb-6-gb-nfc-novo-branco",
+  "marca": "Hotwav",
+  "modelo": "Hotwav A18 Pro Max",
+  "memoria": "128 GB",
+  "ram": "6 GB",
+  "nfc": true,
+  "cores": [
+   "Branco"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1400,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "hotwav-hotwav-a18-pro-max-128-gb-6-gb-nfc-novo-bordo",
+  "marca": "Hotwav",
+  "modelo": "Hotwav A18 Pro Max",
+  "memoria": "128 GB",
+  "ram": "6 GB",
+  "nfc": true,
+  "cores": [
+   "Bordô"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1440,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "poco-poco-c71-64-gb-3-gb-novo-preto",
+  "marca": "Poco",
+  "modelo": "Poco C71",
+  "memoria": "64 GB",
+  "ram": "3 GB",
+  "nfc": false,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1130,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "poco-poco-c71-128-gb-4-gb-novo-azul-dourado-preto",
+  "marca": "Poco",
+  "modelo": "Poco C71",
+  "memoria": "128 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Azul",
+   "Dourado",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1300,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "poco-poco-c81-pro-128-gb-4-gb-novo-dourado-preto-verde",
+  "marca": "Poco",
+  "modelo": "Poco C81 Pro",
+  "memoria": "128 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Dourado",
+   "Preto",
+   "Verde"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1335,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "poco-poco-c81-pro-256-gb-4-gb-novo-dourado-preto-verde",
+  "marca": "Poco",
+  "modelo": "Poco C81 Pro",
+  "memoria": "256 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Dourado",
+   "Preto",
+   "Verde"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1530,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "poco-poco-c85-128-gb-6-gb-nfc-novo-preto-roxo-verde",
+  "marca": "Poco",
+  "modelo": "Poco C85",
+  "memoria": "128 GB",
+  "ram": "6 GB",
+  "nfc": true,
+  "cores": [
+   "Preto",
+   "Roxo",
+   "Verde"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1475,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "poco-poco-c85-256-gb-8-gb-nfc-novo-preto-roxo",
+  "marca": "Poco",
+  "modelo": "Poco C85",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": true,
+  "cores": [
+   "Preto",
+   "Roxo"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1710,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "poco-poco-c85-256-gb-8-gb-nfc-novo-verde",
+  "marca": "Poco",
+  "modelo": "Poco C85",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": true,
+  "cores": [
+   "Verde"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1710,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "poco-poco-m8-5g-256-gb-8-gb-nfc-novo-prata",
+  "marca": "Poco",
+  "modelo": "Poco M8 5G",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": true,
+  "cores": [
+   "Prata"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2120,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "poco-poco-m8-5g-512-gb-12-gb-novo-preto-prata",
+  "marca": "Poco",
+  "modelo": "Poco M8 5G",
+  "memoria": "512 GB",
+  "ram": "12 GB",
+  "nfc": false,
+  "cores": [
+   "Preto",
+   "Prata"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2210,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "poco-poco-m8-5g-512-gb-12-gb-novo-verde",
+  "marca": "Poco",
+  "modelo": "Poco M8 5G",
+  "memoria": "512 GB",
+  "ram": "12 GB",
+  "nfc": false,
+  "cores": [
+   "Verde"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2210,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "poco-poco-m8-pro-5g-512-gb-12-gb-novo-preto",
+  "marca": "Poco",
+  "modelo": "Poco M8 Pro 5G",
+  "memoria": "512 GB",
+  "ram": "12 GB",
+  "nfc": false,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2770,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "poco-poco-x8-5g-256-gb-8-gb-nfc-novo-branco-preto",
+  "marca": "Poco",
+  "modelo": "Poco X8 5G",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": true,
+  "cores": [
+   "Branco",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2610,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "poco-poco-x8-5g-256-gb-8-gb-nfc-novo-laranja",
+  "marca": "Poco",
+  "modelo": "Poco X8 5G",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": true,
+  "cores": [
+   "Laranja"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2610,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "poco-poco-x8-5g-256-gb-12-gb-nfc-novo-branco-preto",
+  "marca": "Poco",
+  "modelo": "Poco X8 5G",
+  "memoria": "256 GB",
+  "ram": "12 GB",
+  "nfc": true,
+  "cores": [
+   "Branco",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2770,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "poco-poco-x8-pro-5g-256-gb-8-gb-nfc-novo-verde-branco-preto-amarelo",
+  "marca": "Poco",
+  "modelo": "Poco X8 Pro 5G",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": true,
+  "cores": [
+   "Verde",
+   "Branco",
+   "Preto",
+   "Amarelo"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 3410,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "poco-poco-x8-pro-5g-512-gb-8-gb-nfc-novo-branco-verde-preto",
+  "marca": "Poco",
+  "modelo": "Poco X8 Pro 5G",
+  "memoria": "512 GB",
+  "ram": "8 GB",
+  "nfc": true,
+  "cores": [
+   "Branco",
+   "Verde",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 3580,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "poco-poco-x8-pro-5g-512-gb-12-gb-nfc-novo-amarelo-verde-branco-preto",
+  "marca": "Poco",
+  "modelo": "Poco X8 Pro 5G",
+  "memoria": "512 GB",
+  "ram": "12 GB",
+  "nfc": true,
+  "cores": [
+   "Amarelo",
+   "Verde",
+   "Branco",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 3820,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "poco-poco-x8-pro-max-5g-256-gb-12-gb-nfc-novo-azul-preto",
+  "marca": "Poco",
+  "modelo": "Poco X8 Pro Max 5G",
+  "memoria": "256 GB",
+  "ram": "12 GB",
+  "nfc": true,
+  "cores": [
+   "Azul",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 3990,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "poco-poco-x8-pro-max-5g-512-gb-12-gb-nfc-novo-laranja-preto",
+  "marca": "Poco",
+  "modelo": "Poco X8 Pro Max 5G",
+  "memoria": "512 GB",
+  "ram": "12 GB",
+  "nfc": true,
+  "cores": [
+   "Laranja",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 4460,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "realme-realme-note-60x-128-gb-4-gb-novo-preto-verde",
+  "marca": "Realme",
+  "modelo": "Realme Note 60x",
+  "memoria": "128 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Preto",
+   "Verde"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1295,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "realme-realme-note-70-128-gb-4-gb-novo-dourado-preto",
+  "marca": "Realme",
+  "modelo": "Realme Note 70",
+  "memoria": "128 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Dourado",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1360,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "realme-realme-note-70-256-gb-4-gb-novo-dourado",
+  "marca": "Realme",
+  "modelo": "Realme Note 70",
+  "memoria": "256 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Dourado"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1570,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "realme-realme-note-70-256-gb-8-gb-novo-dourado-preto",
+  "marca": "Realme",
+  "modelo": "Realme Note 70",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Dourado",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1640,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "realme-realme-note-80-128-gb-4-gb-novo-azul-preto",
+  "marca": "Realme",
+  "modelo": "Realme Note 80",
+  "memoria": "128 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Azul",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1410,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "realme-realme-c100i-128-gb-4-gb-novo-cinza-roxo",
+  "marca": "Realme",
+  "modelo": "Realme C100i",
+  "memoria": "128 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Cinza",
+   "Roxo"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1500,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "realme-realme-c100i-256-gb-4-gb-novo-cinza-roxo",
+  "marca": "Realme",
+  "modelo": "Realme C100i",
+  "memoria": "256 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Cinza",
+   "Roxo"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1650,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "realme-realme-c100x-128-gb-4-gb-novo-azul-dourado",
+  "marca": "Realme",
+  "modelo": "Realme C100x",
+  "memoria": "128 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Azul",
+   "Dourado"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1600,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "realme-realme-c100x-256-gb-8-gb-novo-azul-dourado",
+  "marca": "Realme",
+  "modelo": "Realme C100x",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Azul",
+   "Dourado"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1970,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "realme-realme-c71-128-gb-4-gb-nfc-novo-branco-verde",
+  "marca": "Realme",
+  "modelo": "Realme C71",
+  "memoria": "128 GB",
+  "ram": "4 GB",
+  "nfc": true,
+  "cores": [
+   "Branco",
+   "Verde"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1470,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "realme-realme-c71-5g-128-gb-6-gb-nfc-novo-verde-preto",
+  "marca": "Realme",
+  "modelo": "Realme C71 5G",
+  "memoria": "128 GB",
+  "ram": "6 GB",
+  "nfc": true,
+  "cores": [
+   "Verde",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1570,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "realme-realme-c71-5g-256-gb-8-gb-nfc-novo-preto",
+  "marca": "Realme",
+  "modelo": "Realme C71 5G",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": true,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1650,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "realme-realme-c73-128-gb-4-gb-novo-verde",
+  "marca": "Realme",
+  "modelo": "Realme C73",
+  "memoria": "128 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Verde"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1380,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "realme-realme-c73-256-gb-8-gb-novo-verde",
+  "marca": "Realme",
+  "modelo": "Realme C73",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Verde"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1500,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "realme-realme-c73-256-gb-8-gb-novo-roxo",
+  "marca": "Realme",
+  "modelo": "Realme C73",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Roxo"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1500,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "realme-realme-c75-5g-256-gb-8-gb-novo-dourado-preto",
+  "marca": "Realme",
+  "modelo": "Realme C75 5G",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Dourado",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1810,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "realme-realme-c85-128-gb-6-gb-novo-azul-preto",
+  "marca": "Realme",
+  "modelo": "Realme C85",
+  "memoria": "128 GB",
+  "ram": "6 GB",
+  "nfc": false,
+  "cores": [
+   "Azul",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1810,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "realme-realme-c85-256-gb-8-gb-nfc-novo-azul-preto",
+  "marca": "Realme",
+  "modelo": "Realme C85",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": true,
+  "cores": [
+   "Azul",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2070,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "realme-realme-c85-5g-256-gb-8-gb-nfc-novo-roxo-verde",
+  "marca": "Realme",
+  "modelo": "Realme C85 5G",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": true,
+  "cores": [
+   "Roxo",
+   "Verde"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2180,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "realme-realme-c85-pro-256-gb-8-gb-nfc-novo-roxo-verde",
+  "marca": "Realme",
+  "modelo": "Realme C85 Pro",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": true,
+  "cores": [
+   "Roxo",
+   "Verde"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2195,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "realme-realme-p4-lite-256-gb-4-gb-nfc-novo-cinza",
+  "marca": "Realme",
+  "modelo": "Realme P4 Lite",
+  "memoria": "256 GB",
+  "ram": "4 GB",
+  "nfc": true,
+  "cores": [
+   "Cinza"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1570,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "realme-realme-p4-power-5g-512-gb-12-gb-nfc-novo-laranja-prata",
+  "marca": "Realme",
+  "modelo": "Realme P4 Power 5G",
+  "memoria": "512 GB",
+  "ram": "12 GB",
+  "nfc": true,
+  "cores": [
+   "Laranja",
+   "Prata"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 3340,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-a5-128-gb-4-gb-novo-dourado-preto",
+  "marca": "Redmi",
+  "modelo": "Redmi A5",
+  "memoria": "128 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Dourado",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1210,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-a7-pro-64-gb-4-gb-novo-azul-preto-verde",
+  "marca": "Redmi",
+  "modelo": "Redmi A7 Pro",
+  "memoria": "64 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Azul",
+   "Preto",
+   "Verde"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1135,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-a7-pro-128-gb-4-gb-novo-azul-preto",
+  "marca": "Redmi",
+  "modelo": "Redmi A7 Pro",
+  "memoria": "128 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Azul",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1320,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-15c-128-gb-4-gb-novo-azul-verde",
+  "marca": "Redmi",
+  "modelo": "Redmi 15C",
+  "memoria": "128 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Azul",
+   "Verde"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1380,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-15c-128-gb-4-gb-novo-preto",
+  "marca": "Redmi",
+  "modelo": "Redmi 15C",
+  "memoria": "128 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1380,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-15c-256-gb-8-gb-novo-azul-laranja-preto-verde",
+  "marca": "Redmi",
+  "modelo": "Redmi 15C",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Azul",
+   "Laranja",
+   "Preto",
+   "Verde"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1610,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-15-256-gb-8-gb-novo-roxo",
+  "marca": "Redmi",
+  "modelo": "Redmi 15",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Roxo"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1760,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-17-128-gb-4-gb-novo-azul-preto-roxo",
+  "marca": "Redmi",
+  "modelo": "Redmi 17",
+  "memoria": "128 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Azul",
+   "Preto",
+   "Roxo"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1590,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-17-128-gb-4-gb-nfc-novo-verde",
+  "marca": "Redmi",
+  "modelo": "Redmi 17",
+  "memoria": "128 GB",
+  "ram": "4 GB",
+  "nfc": true,
+  "cores": [
+   "Verde"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1620,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-17-256-gb-6-gb-novo-azul-preto-roxo",
+  "marca": "Redmi",
+  "modelo": "Redmi 17",
+  "memoria": "256 GB",
+  "ram": "6 GB",
+  "nfc": false,
+  "cores": [
+   "Azul",
+   "Preto",
+   "Roxo"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1960,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-17-256-gb-6-gb-novo-verde",
+  "marca": "Redmi",
+  "modelo": "Redmi 17",
+  "memoria": "256 GB",
+  "ram": "6 GB",
+  "nfc": false,
+  "cores": [
+   "Verde"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1940,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-note-15-4g-128-gb-6-gb-nfc-novo-azul-roxo-verde",
+  "marca": "Redmi",
+  "modelo": "Redmi Note 15 4G",
+  "memoria": "128 GB",
+  "ram": "6 GB",
+  "nfc": true,
+  "cores": [
+   "Azul",
+   "Roxo",
+   "Verde"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1830,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-note-15-4g-128-gb-6-gb-nfc-novo-preto",
+  "marca": "Redmi",
+  "modelo": "Redmi Note 15 4G",
+  "memoria": "128 GB",
+  "ram": "6 GB",
+  "nfc": true,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1830,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-note-15-4g-256-gb-8-gb-novo-roxo",
+  "marca": "Redmi",
+  "modelo": "Redmi Note 15 4G",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Roxo"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2050,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-note-15-pro-4g-256-gb-8-gb-novo-azul-preto",
+  "marca": "Redmi",
+  "modelo": "Redmi Note 15 Pro 4G",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Azul",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2310,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-note-15-pro-5g-256-gb-8-gb-novo-azul",
+  "marca": "Redmi",
+  "modelo": "Redmi Note 15 Pro 5G",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Azul"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2730,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-note-15-pro-5g-256-gb-8-gb-nfc-novo-prata-preto",
+  "marca": "Redmi",
+  "modelo": "Redmi Note 15 Pro 5G",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": true,
+  "cores": [
+   "Prata",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2730,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-note-15-pro-5g-512-gb-8-gb-nfc-novo-azul-preto-roxo",
+  "marca": "Redmi",
+  "modelo": "Redmi Note 15 Pro 5G",
+  "memoria": "512 GB",
+  "ram": "8 GB",
+  "nfc": true,
+  "cores": [
+   "Azul",
+   "Preto",
+   "Roxo"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2810,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-note-15-pro-5g-512-gb-12-gb-nfc-novo-preto",
+  "marca": "Redmi",
+  "modelo": "Redmi Note 15 Pro 5G",
+  "memoria": "512 GB",
+  "ram": "12 GB",
+  "nfc": true,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 3220,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-note-15-pro-5g-256-gb-8-gb-nfc-novo-azul-preto",
+  "marca": "Redmi",
+  "modelo": "Redmi Note 15 Pro+ 5G",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": true,
+  "cores": [
+   "Azul",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2920,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-note-15-pro-5g-512-gb-12-gb-nfc-novo-preto-2",
+  "marca": "Redmi",
+  "modelo": "Redmi Note 15 Pro+ 5G",
+  "memoria": "512 GB",
+  "ram": "12 GB",
+  "nfc": true,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 3330,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-note-17-4g-256-gb-8-gb-novo-azul-preto-roxo",
+  "marca": "Redmi",
+  "modelo": "Redmi Note 17 4G",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Azul",
+   "Preto",
+   "Roxo"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2080,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-note-17-5g-128-gb-6-gb-novo-preto-roxo-verde",
+  "marca": "Redmi",
+  "modelo": "Redmi Note 17 5G",
+  "memoria": "128 GB",
+  "ram": "6 GB",
+  "nfc": false,
+  "cores": [
+   "Preto",
+   "Roxo",
+   "Verde"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2070,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-note-17-pro-5g-256-gb-8-gb-novo-azul-laranja-preto-roxo",
+  "marca": "Redmi",
+  "modelo": "Redmi Note 17 Pro 5G",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Azul",
+   "Laranja",
+   "Preto",
+   "Roxo"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2810,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-note-17-pro-max-5g-256-gb-8-gb-novo-branco-preto-verde",
+  "marca": "Redmi",
+  "modelo": "Redmi Note 17 Pro Max 5G",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Branco",
+   "Preto",
+   "Verde"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 3470,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "redmi-redmi-note-17-pro-max-5g-512-gb-8-gb-novo-branco-preto",
+  "marca": "Redmi",
+  "modelo": "Redmi Note 17 Pro Max 5G",
+  "memoria": "512 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Branco",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 3740,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "xiaomi-xiaomi-17t-pro-5g-512-gb-12-gb-nfc-novo-preto",
+  "marca": "Xiaomi",
+  "modelo": "Xiaomi 17T Pro 5G",
+  "memoria": "512 GB",
+  "ram": "12 GB",
+  "nfc": true,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 5230,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "28/11/2026",
+  "notas": []
+ },
+ {
+  "id": "samsung-galaxy-tab-a11-64-gb-4-gb-novo-cinza-preto",
+  "marca": "Samsung",
+  "modelo": "Galaxy Tab A11",
+  "memoria": "64 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Cinza",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1100,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "04/11/2026",
+  "notas": [
+   "SM-X133"
+  ],
+  "tipo": "tablet",
+  "tela": "8,7\""
+ },
+ {
+  "id": "samsung-galaxy-tab-a11-64-gb-4-gb-novo-prata-preto",
+  "marca": "Samsung",
+  "modelo": "Galaxy Tab A11",
+  "memoria": "64 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Prata",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1260,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "04/11/2026",
+  "notas": [
+   "SM-X135G",
+   "4G"
+  ],
+  "tipo": "tablet",
+  "tela": "8,7\""
+ },
+ {
+  "id": "samsung-galaxy-tab-a11-256-gb-8-gb-novo-cinza",
+  "marca": "Samsung",
+  "modelo": "Galaxy Tab A11+",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Cinza"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1825,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "04/11/2026",
+  "notas": [
+   "SM-X230"
+  ],
+  "tipo": "tablet",
+  "tela": "11\""
+ },
+ {
+  "id": "samsung-galaxy-tab-s10-fe-128-gb-8-gb-novo-preto",
+  "marca": "Samsung",
+  "modelo": "Galaxy Tab S10 FE",
+  "memoria": "128 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2670,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "04/11/2026",
+  "notas": [
+   "Caneta inclusa"
+  ],
+  "tipo": "tablet",
+  "tela": "10,9\""
+ },
+ {
+  "id": "poco-poco-pad-x1-512-gb-8-gb-novo-preto",
+  "marca": "Poco",
+  "modelo": "Poco Pad X1",
+  "memoria": "512 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2310,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "04/11/2026",
+  "notas": [],
+  "tipo": "tablet",
+  "tela": "11,2\""
+ },
+ {
+  "id": "poco-poco-pad-m1-256-gb-8-gb-novo-azul-preto",
+  "marca": "Poco",
+  "modelo": "Poco Pad M1",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Azul",
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1970,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "04/11/2026",
+  "notas": [],
+  "tipo": "tablet",
+  "tela": "12,1\""
+ },
+ {
+  "id": "redmi-redmi-pad-2-128-gb-4-gb-novo-preto",
+  "marca": "Redmi",
+  "modelo": "Redmi Pad 2",
+  "memoria": "128 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1380,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "04/11/2026",
+  "notas": [],
+  "tipo": "tablet",
+  "tela": "11\""
+ },
+ {
+  "id": "redmi-redmi-pad-2-128-gb-4-gb-novo-verde",
+  "marca": "Redmi",
+  "modelo": "Redmi Pad 2",
+  "memoria": "128 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Verde"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1410,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "04/11/2026",
+  "notas": [],
+  "tipo": "tablet",
+  "tela": "11\""
+ },
+ {
+  "id": "redmi-redmi-pad-2-128-gb-4-gb-novo-roxo",
+  "marca": "Redmi",
+  "modelo": "Redmi Pad 2",
+  "memoria": "128 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Roxo"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1460,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "04/11/2026",
+  "notas": [],
+  "tipo": "tablet",
+  "tela": "11\""
+ },
+ {
+  "id": "redmi-redmi-pad-2-128-gb-4-gb-novo-preto-2",
+  "marca": "Redmi",
+  "modelo": "Redmi Pad 2",
+  "memoria": "128 GB",
+  "ram": "4 GB",
+  "nfc": false,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1430,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "04/11/2026",
+  "notas": [
+   "Com capa"
+  ],
+  "tipo": "tablet",
+  "tela": "11\""
+ },
+ {
+  "id": "redmi-redmi-pad-2-256-gb-8-gb-novo-verde",
+  "marca": "Redmi",
+  "modelo": "Redmi Pad 2",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Verde"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1590,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "04/11/2026",
+  "notas": [],
+  "tipo": "tablet",
+  "tela": "11\""
+ },
+ {
+  "id": "redmi-redmi-pad-2-256-gb-8-gb-novo-cinza",
+  "marca": "Redmi",
+  "modelo": "Redmi Pad 2",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Cinza"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1595,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "04/11/2026",
+  "notas": [],
+  "tipo": "tablet",
+  "tela": "11\""
+ },
+ {
+  "id": "redmi-redmi-pad-2-256-gb-8-gb-novo-roxo",
+  "marca": "Redmi",
+  "modelo": "Redmi Pad 2",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Roxo"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 1680,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "04/11/2026",
+  "notas": [],
+  "tipo": "tablet",
+  "tela": "11\""
+ },
+ {
+  "id": "redmi-redmi-pad-2-pro-256-gb-8-gb-novo-prata-roxo",
+  "marca": "Redmi",
+  "modelo": "Redmi Pad 2 Pro",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Prata",
+   "Roxo"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2020,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "04/11/2026",
+  "notas": [],
+  "tipo": "tablet",
+  "tela": "12,1\""
+ },
+ {
+  "id": "xiaomi-xiaomi-pad-7-256-gb-8-gb-novo-preto",
+  "marca": "Xiaomi",
+  "modelo": "Xiaomi Pad 7",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2260,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "04/11/2026",
+  "notas": [],
+  "tipo": "tablet",
+  "tela": "11,2\""
+ },
+ {
+  "id": "xiaomi-xiaomi-pad-8-256-gb-8-gb-novo-preto",
+  "marca": "Xiaomi",
+  "modelo": "Xiaomi Pad 8",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 2880,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "04/11/2026",
+  "notas": [],
+  "tipo": "tablet",
+  "tela": "11,2\""
+ },
+ {
+  "id": "xiaomi-xiaomi-pad-8-pro-256-gb-8-gb-novo-preto",
+  "marca": "Xiaomi",
+  "modelo": "Xiaomi Pad 8 Pro",
+  "memoria": "256 GB",
+  "ram": "8 GB",
+  "nfc": false,
+  "cores": [
+   "Preto"
+  ],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 3580,
+  "foto": "",
+  "disponivel": true,
+  "destaque": false,
+  "tabela": "04/11/2026",
+  "notas": [],
+  "tipo": "tablet",
+  "tela": "11,2\""
+ },
+ {
+  "id": "redmi-redmi-smart-pen-novo",
+  "marca": "Redmi",
+  "modelo": "Redmi Smart Pen",
+  "memoria": "",
+  "ram": "",
+  "nfc": false,
+  "cores": [],
+  "condicao": "Novo",
+  "bateria": "",
+  "preco": 540,
+  "foto": "",
+  "disponivel": true,
+  "destaque": true,
+  "tabela": "04/11/2026",
+  "notas": [],
+  "tipo": "tablet",
+  "descricao": "Caneta",
+  "acessorio": true
+ }
+]

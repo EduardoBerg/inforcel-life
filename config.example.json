@@ -1,0 +1,134 @@
+{
+  "nome": "Inforcel Life",
+  "slogan": "Celulares novos e seminovos",
+  "whatsapp": "5521999999999",
+  "instagram": "https://www.instagram.com/inforcel_life/",
+  "razao_social": "Inforcel Life",
+  "cnpj": "",
+  "endereco": "Rua Exemplo, 123 - Rio de Janeiro - RJ",
+  "telefone": "(21) 99999-9999",
+  "horario": "Abrimos às 9h",
+  "mapa": "https://www.google.com/maps/search/?api=1&query=Inforcel+Life+Largo+do+Correia+Guaratiba+Rio+de+Janeiro",
+  "google": {
+    "nota": "5,0",
+    "avaliacoes": 130,
+    "link": "https://www.google.com/maps/search/?api=1&query=Inforcel+Life+Largo+do+Correia+Guaratiba+Rio+de+Janeiro",
+    "depoimentos": [
+      {
+        "nome": "Cliente",
+        "texto": "Exemplo de depoimento."
+      }
+    ]
+  },
+  "garantia": "",
+  "avisos": [
+    "Preços e disponibilidade podem mudar a qualquer momento. Confirme no WhatsApp antes de comprar."
+  ],
+  "categorias": [
+    {
+      "id": "iphone-novos",
+      "titulo": "iPhones novos",
+      "chip": "iPhones novos",
+      "nota": "Lacrados, com garantia Apple. Os marcados como caixa aberta nunca foram ativados.",
+      "filtro": {
+        "marca": [
+          "Apple"
+        ],
+        "condicao": "Novo"
+      },
+      "ordem": "recentes",
+      "ocultar_notas": [
+        "Lacrado",
+        "Garantia Apple"
+      ]
+    },
+    {
+      "id": "iphone-seminovos",
+      "titulo": "iPhones seminovos",
+      "chip": "iPhones seminovos",
+      "nota": "Versão EUA (importada dos Estados Unidos). Garantia de 30 dias, sem garantia na bateria, e acompanha apenas o aparelho, sem acessórios.",
+      "filtro": {
+        "marca": [
+          "Apple"
+        ],
+        "condicao": "Seminovo"
+      },
+      "ordem": "recentes",
+      "ocultar_notas": [
+        "Versão EUA"
+      ]
+    },
+    {
+      "id": "xiaomi",
+      "titulo": "Xiaomi e Redmi",
+      "chip": "Xiaomi e Redmi",
+      "nota": "",
+      "filtro": {
+        "marca": [
+          "Xiaomi",
+          "Redmi"
+        ]
+      },
+      "ordem": "preco",
+      "ocultar_notas": []
+    },
+    {
+      "id": "poco",
+      "titulo": "Poco",
+      "chip": "Poco",
+      "nota": "",
+      "filtro": {
+        "marca": [
+          "Poco"
+        ]
+      },
+      "ordem": "preco",
+      "ocultar_notas": []
+    },
+    {
+      "id": "realme",
+      "titulo": "Realme",
+      "chip": "Realme",
+      "nota": "",
+      "filtro": {
+        "marca": [
+          "Realme"
+        ]
+      },
+      "ordem": "preco",
+      "ocultar_notas": []
+    },
+    {
+      "id": "outras",
+      "titulo": "Honor e Hotwav",
+      "chip": "Outras marcas",
+      "nota": "",
+      "filtro": {
+        "marca": [
+          "Honor",
+          "Hotwav",
+          "Tecno"
+        ]
+      },
+      "ordem": "preco",
+      "ocultar_notas": []
+    },
+    {
+      "id": "tablets",
+      "titulo": "Tablets",
+      "chip": "Tablets",
+      "nota": "",
+      "filtro": {
+        "marca": [
+          "Samsung",
+          "Xiaomi",
+          "Redmi",
+          "Poco"
+        ],
+        "tipo": "tablet"
+      },
+      "ordem": "preco",
+      "ocultar_notas": []
+    }
+  ]
+}

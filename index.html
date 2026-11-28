@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inforcel Life | Celulares novos e seminovos</title>
+<meta name="description" content="iPhone, Xiaomi, Redmi, Poco, Realme e mais, com preços atualizados e compra pelo WhatsApp.">
+<meta name="theme-color" content="#0B1F3F">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="pular" href="#catalogo">Ir para o catálogo</a>
+
+<header class="letreiro">
+  <div class="wrap hero">
+    <div class="hero-txt">
+      <div class="identidade">
+        <img class="logo" src="logo-160.webp" srcset="logo-160.webp 1x, logo-320.webp 2x" width="112" height="112" alt="Logo da Inforcel Life">
+        <div>
+          <h1 id="nome-loja" class="marca">Inforcel Life</h1>
+          <p id="slogan" class="lema"></p>
+        </div>
+      </div>
+      <p class="hero-sub">iPhone, Xiaomi, Redmi, Poco, Realme e mais, com preços atualizados e compra direto pelo WhatsApp.</p>
+      <div class="hero-acoes">
+        <a id="wa-topo" class="btn chamar" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn ghost" href="#catalogo">Ver catálogo</a>
+      </div>
+      <ul id="hero-stats" class="stats"></ul>
+    </div>
+    <div class="hero-arte" aria-hidden="true">
+      <svg viewBox="0 0 380 460" xmlns="http://www.w3.org/2000/svg" focusable="false">
+        <defs>
+          <linearGradient id="tela" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#0E2A5C"/><stop offset=".55" stop-color="#0A6C8E"/><stop offset="1" stop-color="#8EDB2A"/>
+          </linearGradient>
+          <linearGradient id="corpo" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#1B3A6B"/><stop offset="1" stop-color="#0A1830"/>
+          </linearGradient>
+          <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+            <stop offset="0" stop-color="#38D6FF" stop-opacity=".35"/><stop offset="1" stop-color="#38D6FF" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <ellipse cx="190" cy="240" rx="190" ry="210" fill="url(#halo)"/>
+        <g class="aparelho-atras">
+          <g transform="rotate(11 250 210)">
+            <rect x="170" y="40" width="160" height="330" rx="30" fill="url(#corpo)" stroke="#2F5596" stroke-width="2"/>
+            <rect x="184" y="54" width="68" height="68" rx="18" fill="#08142A" stroke="#2F5596" stroke-width="1.5"/>
+            <circle cx="205" cy="75" r="11" fill="#0F2547" stroke="#5A86D1" stroke-width="2"/>
+            <circle cx="205" cy="75" r="4" fill="#38D6FF"/>
+            <circle cx="232" cy="75" r="11" fill="#0F2547" stroke="#5A86D1" stroke-width="2"/>
+            <circle cx="232" cy="75" r="4" fill="#38D6FF"/>
+            <circle cx="218" cy="102" r="11" fill="#0F2547" stroke="#5A86D1" stroke-width="2"/>
+            <circle cx="218" cy="102" r="4" fill="#38D6FF"/>
+            <circle cx="292" cy="68" r="5" fill="#8EDB2A"/>
+          </g>
+        </g>
+        <g class="aparelho-frente">
+          <g transform="rotate(-7 130 250)">
+            <rect x="30" y="80" width="190" height="370" rx="36" fill="#050B17" stroke="#8EDB2A" stroke-opacity=".7" stroke-width="2"/>
+            <rect x="40" y="90" width="170" height="350" rx="28" fill="url(#tela)"/>
+            <rect x="97" y="102" width="56" height="16" rx="8" fill="#050B17"/>
+            <text x="125" y="190" text-anchor="middle" font-family="Space Grotesk, Archivo, sans-serif" font-size="52" font-weight="700" fill="#fff" fill-opacity=".95">9:41</text>
+            <rect x="58" y="240" width="134" height="52" rx="16" fill="#fff" fill-opacity=".16"/>
+            <rect x="72" y="256" width="60" height="8" rx="4" fill="#fff" fill-opacity=".8"/>
+            <rect x="72" y="272" width="94" height="6" rx="3" fill="#fff" fill-opacity=".45"/>
+            <rect x="58" y="304" width="134" height="52" rx="16" fill="#fff" fill-opacity=".16"/>
+            <rect x="72" y="320" width="48" height="8" rx="4" fill="#fff" fill-opacity=".8"/>
+            <rect x="72" y="336" width="80" height="6" rx="3" fill="#fff" fill-opacity=".45"/>
+            <rect x="100" y="424" width="50" height="5" rx="2.5" fill="#fff" fill-opacity=".7"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<nav class="categorias" aria-label="Categorias">
+  <div class="wrap"><ul id="chips"></ul></div>
+</nav>
+
+<main class="wrap">
+  <section class="busca" aria-label="Buscar">
+    <div class="busca-campos">
+      <input id="busca" type="search" placeholder="Buscar: iPhone 15, Poco X8, azul" aria-label="Buscar modelo ou cor" autocomplete="off" enterkeyhint="search">
+      <select id="f-mem" aria-label="Memória">
+        <option value="">Toda memória</option>
+        <option>64 GB</option>
+        <option>128 GB</option>
+        <option>256 GB</option>
+        <option>512 GB</option>
+        <option>1 TB</option>
+      </select>
+    </div>
+    <p id="atualizado" class="atualizado"></p>
+    <ul id="avisos" class="avisos" hidden></ul>
+  </section>
+
+  <div id="catalogo"></div>
+  <p id="vazio" class="vazio" hidden>Nenhum aparelho com essa busca. Chame no WhatsApp: podemos procurar para você.</p>
+</main>
+
+<section id="loja" class="loja" aria-labelledby="loja-titulo" hidden>
+  <div class="wrap">
+    <h2 id="loja-titulo">Loja e contato</h2>
+    <div class="loja-grade">
+      <address id="loja-dados"></address>
+      <div id="loja-google" class="loja-google" hidden></div>
+    </div>
+  </div>
+</section>
+
+<footer class="rodape">
+  <div class="wrap">
+    <p id="garantia"></p>
+    <p class="aviso">Não somos revendedor autorizado de nenhuma dessas marcas. Apple, iPhone, Samsung, Galaxy, Xiaomi, Redmi, Poco, Realme, Honor, Hotwav e Tecno são marcas registradas de seus respectivos proprietários e aparecem aqui apenas para identificar os modelos à venda.</p>
+    <p id="empresa" class="empresa"></p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ComputerStore","name":"Inforcel Life","url":"https://inforcellife.com.br","telephone":"+5521999999999","address":{"@type":"PostalAddress","streetAddress":"Estrada do Mato Alto, Praça Largo do Correia, nº 2883","addressLocality":"Rio de Janeiro","addressRegion":"RJ","postalCode":"23030-450","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"130"}}
+</script>
+<script src="app.js"></script>
+</body>
+</html>
